@@ -1,0 +1,12 @@
+{
+  "produits": [
+    { "id": "1", "reference": "REF001", "designation": "Ordinateur portable Dell Inspiron", "marque": "Dell", "prixAchat": 1800, "prixVente": 2200, "qtestock": 10, "imageartpetitf": "https://picsum.photos/seed/laptop/300/300" },
+    { "id": "2", "reference": "REF002", "designation": "Souris sans fil Logitech", "marque": "Logitech", "prixAchat": 40, "prixVente": 65, "qtestock": 50, "imageartpetitf": "https://picsum.photos/seed/mouse/300/300" },
+    { "id": "3", "reference": "REF003", "designation": "Clavier mécanique Razer", "marque": "Razer", "prixAchat": 150, "prixVente": 220, "qtestock": 25, "imageartpetitf": "https://picsum.photos/seed/keyboard/300/300" },
+    { "id": "4", "reference": "REF004", "designation": "Écran 24 pouces Samsung", "marque": "Samsung", "prixAchat": 400, "prixVente": 550, "qtestock": 15, "imageartpetitf": "https://picsum.photos/seed/screen/300/300" },
+    { "id": "5", "reference": "REF005", "designation": "Casque audio Sony", "marque": "Sony", "prixAchat": 200, "prixVente": 300, "qtestock": 20, "imageartpetitf": "https://picsum.photos/seed/headset/300/300" },
+    { "id": "6", "reference": "REF006", "designation": "Eau minérale Delice 1.5L", "marque": "Delice", "prixAchat": 0.4, "prixVente": 0.65, "qtestock": 100, "imageartpetitf": "https://picsum.photos/seed/water/300/300" },
+    { "id": "7", "reference": "REF007", "designation": "Thon à l'huile d'olive El Manar", "marque": "El Manar", "prixAchat": 10, "prixVente": 12.5, "qtestock": 40, "imageartpetitf": "https://picsum.photos/seed/tuna/300/300" },
+    { "id": "8", "reference": "REF008", "designation": "Smartphone Infinix Smart 5 (stock épuisé)", "marque": "Infinix", "prixAchat": 300, "prixVente": 349, "qtestock": 1, "imageartpetitf": "https://picsum.photos/seed/phone/300/300" }
+  ]
+}
